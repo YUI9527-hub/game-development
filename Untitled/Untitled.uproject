@@ -1,0 +1,21 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.4",
+	"Category": "",
+	"Description": "《无题》Untitled - 第一人称规则怪谈解谜恐怖 (UE5.4 / PC-Steam)",
+	"Modules": [
+		{
+			"Name": "Untitled",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine"
+			]
+		}
+	],
+	"Plugins": [
+		{ "Name": "EnhancedInput", "Enabled": true },
+		{ "Name": "Niagara", "Enabled": true },
+		{ "Name": "OnlineSubsystemUtils", "Enabled": true }
+	]
+}
